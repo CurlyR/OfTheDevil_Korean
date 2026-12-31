@@ -1,24 +1,33 @@
-# of the Devil 한글 패치 v1.0.3
+# of the Devil 한글 패치 v1.0.4
 
 **번역 : 컬리비(curlyB)**
 
-[of the Devil](https://store.steampowered.com/app/2739630/of_the_Devil/) Steam Windows판 **Build 27716096** 기준입니다.  
+[of the Devil](https://store.steampowered.com/app/2739630/of_the_Devil/) Steam Windows판 **Build 27716096** 기준입니다.
+
 Steam Deck에서는 SteamOS에서 Proton으로 실행하는 Windows판에 적용합니다.
 
 게임 폴더에 파일을 덮어쓰면 영어 문구가 한국어로 표시됩니다. 별도 설치 프로그램이나 언어 설정은 필요 없습니다.
 
 ## 패치 파일
 
-[Windows용 한글 패치 다운로드](https://github.com/CurlyR/OfTheDevil_Korean/releases/download/v1.0.3/OfTheDevil_Korean_v1.0.3.zip)
+[Windows용 한글 패치 다운로드](https://github.com/CurlyR/OfTheDevil_Korean/releases/download/v1.0.4/OfTheDevil_Korean_v1.0.4.zip)
 
-[Steam Deck용 한글 패치 다운로드](https://github.com/CurlyR/OfTheDevil_Korean/releases/download/v1.0.3/OfTheDevil_Korean_v1.0.3_SteamDeck.zip)
+[Steam Deck용 한글 패치 다운로드](https://github.com/CurlyR/OfTheDevil_Korean/releases/download/v1.0.4/OfTheDevil_Korean_v1.0.4_SteamDeck.zip)
 
 사용 환경에 맞는 ZIP 하나만 받으세요.
 
 | 사용 환경 | 파일명 |
 | --- | --- |
-| Windows PC / Windows를 설치한 Steam Deck | `OfTheDevil_Korean_v1.0.3.zip` |
-| Steam Deck 기본 SteamOS | `OfTheDevil_Korean_v1.0.3_SteamDeck.zip` |
+| Windows PC / Windows를 설치한 Steam Deck | `OfTheDevil_Korean_v1.0.4.zip` |
+| Steam Deck 기본 SteamOS | `OfTheDevil_Korean_v1.0.4_SteamDeck.zip` |
+
+같은 빌드에서 이전 패치를 사용 중이라면 원본 백업은 보관하고 새 버전의 **`of the Devil_Data` 폴더**를 그대로 덮어쓰세요.
+
+## v1.0.4 변경 사항
+
+- 휴대폰에서 아이콘을 선택할 때 상단에 뜨는 ‘휴대폰 닫기’, ‘저장’, ‘불러오기’, ‘휴대폰 꾸미기’ 등 안내 문구를 한국어로 바꿨습니다.
+- 대화 기록에 영어로 남아 있던 화자명 4개를 번역했습니다. ‘MUFFLED VOICE’는 ‘먹먹한 목소리’로 표시됩니다.
+- 자동 재생 상태와 잠금 안내에 남아 있던 영어 문구를 번역했습니다.
 
 ## v1.0.3 변경 사항
 
@@ -27,7 +36,18 @@ Steam Deck에서는 SteamOS에서 Proton으로 실행하는 Windows판에 적용
 - ‘내기할래요?’, ‘승부 포기’, 여신의 리본, 블랙잭, 일부 증거품과 안내 화면에 한글을 넣었습니다.
 - v1.0.2에서 조정한 대사창 본문 크기 48을 유지했습니다.
 
-같은 빌드에서 이전 패치를 사용했다면 그대로 덮어쓰세요. 처음 설치할 때 보관한 원본 백업은 유지해 주세요.
+## v1.0.2 변경 사항
+
+- 긴 대사를 읽기 편하도록 기본 대사창 본문의 글자 크기를 62에서 48로 줄였습니다. 인물 이름, 메뉴, 선택지와 조작 안내의 크기는 그대로입니다.
+
+## v1.0.1 변경 사항
+
+- 메인 메뉴와 주요 제목에 굵고 폭이 좁은 도현체를 적용했습니다.
+- 대사와 조작 안내는 프리텐다드 미디엄으로 바꾸고, 설정 화면은 글자가 뭉치지 않게 굵기를 조정했습니다.
+
+## v1.0 변경 사항
+
+- 에피소드 0~3과 보너스 시나리오, 메뉴와 조작 안내를 한국어로 플레이할 수 있는 첫 버전을 공개했습니다.
 
 ## 한글화 내용
 
@@ -46,20 +66,20 @@ Steam Deck에서는 SteamOS에서 Proton으로 실행하는 Windows판에 적용
 
 **기존 `of the Devil_Data` 폴더를 지우지 마세요.** 패치에는 변경된 파일만 들어 있습니다. 폴더 안에 같은 이름의 폴더가 하나 더 생기면 적용되지 않습니다.
 
-## Windows 설치 방법
+## Windows 설치 및 업데이트
 
 1. Windows용 ZIP을 별도 폴더에 압축 해제합니다.
 2. 압축을 푼 `of the Devil_Data` 폴더를 `of the Devil.exe`가 있는 게임 설치 폴더에 복사합니다.
 3. 이름이 같은 파일은 **모두 덮어쓰기** 한 뒤 Steam에서 게임을 실행합니다.
 
-## Steam Deck 설치 방법 — SteamOS
+## Steam Deck 설치 및 업데이트 — SteamOS
 
 1. 데스크톱 모드에서 Steam Deck용 ZIP을 별도 폴더에 압축 해제합니다.
 2. 파일 관리자(Dolphin)에서 압축을 푼 `of the Devil_Data` 폴더를 `of the Devil.exe`가 있는 게임 설치 폴더에 복사합니다. 폴더 이름의 대소문자를 그대로 유지하세요.
 3. 같은 이름의 폴더는 **병합**하고 중복된 파일은 **모두 덮어쓰기** 합니다.
 4. 게임 모드로 돌아가 Steam에서 게임을 실행합니다.
 
-Steam Deck용은 파일 경로와 덮어쓰기, 복원을 확인했습니다. Steam Deck 실기에서의 실행은 확인하지 못했습니다.
+Steam Deck 실기에서의 실행은 확인하지 못했습니다.
 
 ## 복원
 
