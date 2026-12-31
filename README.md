@@ -1,4 +1,4 @@
-# of the Devil 한글 패치 v1.0
+# of the Devil 한글 패치 v1.0.1
 
 **번역 : 컬리비(curlyB)**
 
@@ -9,16 +9,23 @@ Steam Deck에서는 SteamOS에서 Proton으로 실행하는 Windows판에 적용
 
 ## 패치 파일
 
-[Windows용 한글 패치 다운로드](https://github.com/CurlyR/OfTheDevil_Korean/releases/download/v1.0/OfTheDevil_Korean_v1.0.zip)
+[Windows용 한글 패치 다운로드](https://github.com/CurlyR/OfTheDevil_Korean/releases/download/v1.0.1/OfTheDevil_Korean_v1.0.1.zip)
 
-[Steam Deck용 한글 패치 다운로드](https://github.com/CurlyR/OfTheDevil_Korean/releases/download/v1.0/OfTheDevil_Korean_v1.0_SteamDeck.zip)
+[Steam Deck용 한글 패치 다운로드](https://github.com/CurlyR/OfTheDevil_Korean/releases/download/v1.0.1/OfTheDevil_Korean_v1.0.1_SteamDeck.zip)
 
 사용 환경에 맞는 ZIP 하나만 받으세요.
 
 | 사용 환경 | 파일명 |
 | --- | --- |
-| Windows PC / Windows를 설치한 Steam Deck | `OfTheDevil_Korean_v1.0.zip` |
-| Steam Deck 기본 SteamOS | `OfTheDevil_Korean_v1.0_SteamDeck.zip` |
+| Windows PC / Windows를 설치한 Steam Deck | `OfTheDevil_Korean_v1.0.1.zip` |
+| Steam Deck 기본 SteamOS | `OfTheDevil_Korean_v1.0.1_SteamDeck.zip` |
+
+## v1.0.1 변경 사항
+
+- 메인 메뉴와 주요 제목에 굵고 폭이 좁은 도현체를 적용했습니다.
+- 대사와 조작 안내는 프리텐다드 미디엄으로 바꾸고, 설정 화면은 글자가 뭉치지 않게 굵기를 조정했습니다.
+
+같은 게임 빌드에서 v1.0을 사용 중이라면 그대로 덮어쓰세요. 처음 설치할 때 보관한 원본 백업은 유지해 주세요.
 
 ## 한글화 내용
 
@@ -33,7 +40,7 @@ Steam Deck에서는 SteamOS에서 Proton으로 실행하는 Windows판에 적용
 - 게임을 완전히 종료하세요. Steam Deck에서는 **Steam 메뉴 → 전원 → 데스크톱으로 전환**을 선택하세요.
 - Steam 라이브러리에서 **of the Devil → 톱니바퀴 → 관리 → 로컬 파일 보기**로 설치 폴더를 엽니다.
 - 설치 폴더에서 두 단계 위로 올라가 `steamapps` 폴더의 `appmanifest_2739630.acf`를 텍스트 편집기로 엽니다. **`"buildid"` 옆 숫자가 27716096일 때만 적용하세요.**
-- 원본 `of the Devil_Data` 폴더를 게임 설치 폴더 밖에 백업해 두세요. 자동 백업과 호환성 검사 기능은 없습니다.
+- 처음 적용한다면 원본 `of the Devil_Data` 폴더를 게임 설치 폴더 밖에 백업해 두세요. 자동 백업과 호환성 검사 기능은 없습니다.
 
 **기존 `of the Devil_Data` 폴더를 지우지 마세요.** 패치에는 변경된 파일만 들어 있습니다. 폴더 안에 같은 이름의 폴더가 하나 더 생기면 적용되지 않습니다.
 
@@ -60,6 +67,6 @@ Steam Deck용은 파일 경로와 덮어쓰기, 복원을 확인했습니다. St
 
 ## 글꼴 및 라이선스
 
-나눔고딕과 Liberation Sans를 바탕으로 만든 OTD KO Fallback을 사용합니다. 저작권 고지와 SIL Open Font License 1.1 전문은 각 ZIP의 `LICENSES` 폴더에 있습니다.
+도현체와 Sixtyfour를 바탕으로 만든 OTD KO Display, 프리텐다드와 Liberation Sans를 바탕으로 만든 OTD KO Fallback을 사용합니다. 저작권 고지와 SIL Open Font License 1.1 전문은 각 ZIP의 `LICENSES` 폴더에 있습니다.
 
 게임과 원작 자산의 권리는 원저작자에게 있습니다.
