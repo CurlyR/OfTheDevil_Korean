@@ -1,4 +1,4 @@
-# of the Devil 한글 패치 v1.0.1
+# of the Devil 한글 패치 v1.0.2
 
 **번역 : 컬리비(curlyB)**
 
@@ -9,23 +9,22 @@ Steam Deck에서는 SteamOS에서 Proton으로 실행하는 Windows판에 적용
 
 ## 패치 파일
 
-[Windows용 한글 패치 다운로드](https://github.com/CurlyR/OfTheDevil_Korean/releases/download/v1.0.1/OfTheDevil_Korean_v1.0.1.zip)
+[Windows용 한글 패치 다운로드](https://github.com/CurlyR/OfTheDevil_Korean/releases/download/v1.0.2/OfTheDevil_Korean_v1.0.2.zip)
 
-[Steam Deck용 한글 패치 다운로드](https://github.com/CurlyR/OfTheDevil_Korean/releases/download/v1.0.1/OfTheDevil_Korean_v1.0.1_SteamDeck.zip)
+[Steam Deck용 한글 패치 다운로드](https://github.com/CurlyR/OfTheDevil_Korean/releases/download/v1.0.2/OfTheDevil_Korean_v1.0.2_SteamDeck.zip)
 
 사용 환경에 맞는 ZIP 하나만 받으세요.
 
 | 사용 환경 | 파일명 |
 | --- | --- |
-| Windows PC / Windows를 설치한 Steam Deck | `OfTheDevil_Korean_v1.0.1.zip` |
-| Steam Deck 기본 SteamOS | `OfTheDevil_Korean_v1.0.1_SteamDeck.zip` |
+| Windows PC / Windows를 설치한 Steam Deck | `OfTheDevil_Korean_v1.0.2.zip` |
+| Steam Deck 기본 SteamOS | `OfTheDevil_Korean_v1.0.2_SteamDeck.zip` |
 
-## v1.0.1 변경 사항
+## v1.0.2 변경 사항
 
-- 메인 메뉴와 주요 제목에 굵고 폭이 좁은 도현체를 적용했습니다.
-- 대사와 조작 안내는 프리텐다드 미디엄으로 바꾸고, 설정 화면은 글자가 뭉치지 않게 굵기를 조정했습니다.
+- 긴 대사를 읽기 편하도록 기본 대사창 본문의 글자 크기를 62에서 48로 줄였습니다. 인물 이름, 메뉴, 선택지와 조작 안내의 크기는 그대로입니다.
 
-같은 게임 빌드에서 v1.0을 사용 중이라면 그대로 덮어쓰세요. 처음 설치할 때 보관한 원본 백업은 유지해 주세요.
+같은 게임 빌드에서 v1.0이나 v1.0.1을 사용 중이라면 그대로 덮어쓰세요. 처음 설치할 때 보관한 원본 백업은 유지해 주세요.
 
 ## 한글화 내용
 
