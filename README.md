@@ -1,4 +1,4 @@
-# of the Devil 한글 패치 v1.0.2
+# of the Devil 한글 패치 v1.0.3
 
 **번역 : 컬리비(curlyB)**
 
@@ -9,22 +9,25 @@ Steam Deck에서는 SteamOS에서 Proton으로 실행하는 Windows판에 적용
 
 ## 패치 파일
 
-[Windows용 한글 패치 다운로드](https://github.com/CurlyR/OfTheDevil_Korean/releases/download/v1.0.2/OfTheDevil_Korean_v1.0.2.zip)
+[Windows용 한글 패치 다운로드](https://github.com/CurlyR/OfTheDevil_Korean/releases/download/v1.0.3/OfTheDevil_Korean_v1.0.3.zip)
 
-[Steam Deck용 한글 패치 다운로드](https://github.com/CurlyR/OfTheDevil_Korean/releases/download/v1.0.2/OfTheDevil_Korean_v1.0.2_SteamDeck.zip)
+[Steam Deck용 한글 패치 다운로드](https://github.com/CurlyR/OfTheDevil_Korean/releases/download/v1.0.3/OfTheDevil_Korean_v1.0.3_SteamDeck.zip)
 
 사용 환경에 맞는 ZIP 하나만 받으세요.
 
 | 사용 환경 | 파일명 |
 | --- | --- |
-| Windows PC / Windows를 설치한 Steam Deck | `OfTheDevil_Korean_v1.0.2.zip` |
-| Steam Deck 기본 SteamOS | `OfTheDevil_Korean_v1.0.2_SteamDeck.zip` |
+| Windows PC / Windows를 설치한 Steam Deck | `OfTheDevil_Korean_v1.0.3.zip` |
+| Steam Deck 기본 SteamOS | `OfTheDevil_Korean_v1.0.3_SteamDeck.zip` |
 
-## v1.0.2 변경 사항
+## v1.0.3 변경 사항
 
-- 긴 대사를 읽기 편하도록 기본 대사창 본문의 글자 크기를 62에서 48로 줄였습니다. 인물 이름, 메뉴, 선택지와 조작 안내의 크기는 그대로입니다.
+- 스테이와 레이즈, 추궁 등 선택지의 상세 설명 129개를 번역했습니다. 원래의 글자 표시 효과와 분기 순서를 유지했습니다.
+- 재판 질문, 장면명, 인물 표시, 입력 안내 등 420곳의 문구를 추가로 번역했습니다.
+- ‘내기할래요?’, ‘승부 포기’, 여신의 리본, 블랙잭, 일부 증거품과 안내 화면에 한글을 넣었습니다.
+- v1.0.2에서 조정한 대사창 본문 크기 48을 유지했습니다.
 
-같은 게임 빌드에서 v1.0이나 v1.0.1을 사용 중이라면 그대로 덮어쓰세요. 처음 설치할 때 보관한 원본 백업은 유지해 주세요.
+같은 빌드에서 이전 패치를 사용했다면 그대로 덮어쓰세요. 처음 설치할 때 보관한 원본 백업은 유지해 주세요.
 
 ## 한글화 내용
 
@@ -32,7 +35,7 @@ Steam Deck에서는 SteamOS에서 Proton으로 실행하는 Windows판에 적용
 - 메뉴와 설정, 조작 안내, 인물 소개, 증거품 설명, 기사, 용어집
 - 한글 글꼴 적용 및 버튼과 조작 안내의 글자 크기 조정
 
-에피소드 1~3을 플레이하려면 해당 DLC를 보유해야 합니다. 로고와 그림에 새겨진 영문, 일부 설정값과 빈 저장 슬롯 표시는 영어로 남습니다.
+에피소드 1~3을 플레이하려면 해당 DLC를 보유해야 합니다. 일부 배경 간판과 삽화 속 영문, 로고, 실행 중 생성되는 설정값과 빈 저장 슬롯 문구는 원문으로 표시될 수 있습니다.
 
 ## 설치 전 공통 안내
 
@@ -66,6 +69,6 @@ Steam Deck용은 파일 경로와 덮어쓰기, 복원을 확인했습니다. St
 
 ## 글꼴 및 라이선스
 
-도현체와 Sixtyfour를 바탕으로 만든 OTD KO Display, 프리텐다드와 Liberation Sans를 바탕으로 만든 OTD KO Fallback을 사용합니다. 저작권 고지와 SIL Open Font License 1.1 전문은 각 ZIP의 `LICENSES` 폴더에 있습니다.
+도현체와 Sixtyfour를 바탕으로 만든 OTD KO Display, 프리텐다드와 Liberation Sans를 바탕으로 만든 OTD KO Fallback을 사용합니다. 일부 연출에는 검은고딕을 사용했습니다. 저작권 고지와 SIL Open Font License 1.1 전문은 각 ZIP의 `LICENSES` 폴더에 있습니다.
 
 게임과 원작 자산의 권리는 원저작자에게 있습니다.
