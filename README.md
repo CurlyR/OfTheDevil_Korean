@@ -1,4 +1,4 @@
-# of the Devil 한글 패치 v1.0.4
+# of the Devil 한글 패치 v1.0.5
 
 **번역 : 컬리비(curlyB)**
 
@@ -10,18 +10,25 @@ Steam Deck에서는 SteamOS에서 Proton으로 실행하는 Windows판에 적용
 
 ## 패치 파일
 
-[Windows용 한글 패치 다운로드](https://github.com/CurlyR/OfTheDevil_Korean/releases/download/v1.0.4/OfTheDevil_Korean_v1.0.4.zip)
+[Windows용 한글 패치 다운로드](https://github.com/CurlyR/OfTheDevil_Korean/releases/download/v1.0.5/OfTheDevil_Korean_v1.0.5.zip)
 
-[Steam Deck용 한글 패치 다운로드](https://github.com/CurlyR/OfTheDevil_Korean/releases/download/v1.0.4/OfTheDevil_Korean_v1.0.4_SteamDeck.zip)
+[Steam Deck용 한글 패치 다운로드](https://github.com/CurlyR/OfTheDevil_Korean/releases/download/v1.0.5/OfTheDevil_Korean_v1.0.5_SteamDeck.zip)
 
 사용 환경에 맞는 ZIP 하나만 받으세요.
 
 | 사용 환경 | 파일명 |
 | --- | --- |
-| Windows PC / Windows를 설치한 Steam Deck | `OfTheDevil_Korean_v1.0.4.zip` |
-| Steam Deck 기본 SteamOS | `OfTheDevil_Korean_v1.0.4_SteamDeck.zip` |
+| Windows PC / Windows를 설치한 Steam Deck | `OfTheDevil_Korean_v1.0.5.zip` |
+| Steam Deck 기본 SteamOS | `OfTheDevil_Korean_v1.0.5_SteamDeck.zip` |
 
 같은 빌드에서 이전 패치를 사용 중이라면 원본 백업은 보관하고 새 버전의 **`of the Devil_Data` 폴더**를 그대로 덮어쓰세요.
+
+## v1.0.5 변경 사항
+
+- 에피소드 0~3과 보너스 시나리오, 휴대폰 용어집에서 다르게 쓰이던 인명과 기업명, 법률·수사·기술 용어를 정리했습니다.
+- ‘가상 외부 통근 작업 제도(VWRP)’와 ‘자율 참여형 범죄 감시 시스템(OPTICS)’처럼 주요 약칭을 처음 접할 때 한글 명칭도 함께 표시합니다. 하오 인더스트리의 약칭은 ‘하인디’로 통일했습니다.
+- 증거품과 인물 정보, 기사 제목, 재판 선택지를 해당 대사의 표현과 맞췄습니다. 원작에서 구분하는 정식 명칭과 별칭은 유지했습니다.
+- ‘빠른 저장’, ‘빠른 불러오기’, ‘대화 기록’ 등 메뉴와 튜토리얼의 표현을 맞추고, ‘조작 안내 숨김’과 ‘UI 숨김’을 구분했습니다.
 
 ## v1.0.4 변경 사항
 
