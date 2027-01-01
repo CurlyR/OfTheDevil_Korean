@@ -1,4 +1,4 @@
-# of the Devil 한글 패치 v1.0.6
+# of the Devil 한글 패치 v1.0.7
 
 **번역 : 컬리비(curlyB)**
 
@@ -10,18 +10,23 @@ Steam Deck에서는 SteamOS에서 Proton으로 실행하는 Windows판에 적용
 
 ## 패치 파일
 
-[Windows용 한글 패치 다운로드](https://github.com/CurlyR/OfTheDevil_Korean/releases/download/v1.0.6/OfTheDevil_Korean_v1.0.6.zip)
+[Windows용 한글 패치 다운로드](https://github.com/CurlyR/OfTheDevil_Korean/releases/download/v1.0.7/OfTheDevil_Korean_v1.0.7.zip)
 
-[Steam Deck용 한글 패치 다운로드](https://github.com/CurlyR/OfTheDevil_Korean/releases/download/v1.0.6/OfTheDevil_Korean_v1.0.6_SteamDeck.zip)
+[Steam Deck용 한글 패치 다운로드](https://github.com/CurlyR/OfTheDevil_Korean/releases/download/v1.0.7/OfTheDevil_Korean_v1.0.7_SteamDeck.zip)
 
 사용 환경에 맞는 ZIP 하나만 받으세요.
 
 | 사용 환경 | 파일명 |
 | --- | --- |
-| Windows PC / Windows를 설치한 Steam Deck | `OfTheDevil_Korean_v1.0.6.zip` |
-| Steam Deck 기본 SteamOS | `OfTheDevil_Korean_v1.0.6_SteamDeck.zip` |
+| Windows PC / Windows를 설치한 Steam Deck | `OfTheDevil_Korean_v1.0.7.zip` |
+| Steam Deck 기본 SteamOS | `OfTheDevil_Korean_v1.0.7_SteamDeck.zip` |
 
 같은 빌드에서 이전 패치를 사용 중이라면 원본 백업은 보관하고 새 버전의 **`of the Devil_Data` 폴더**를 그대로 덮어쓰세요.
+
+## v1.0.7 변경 사항
+
+- 레예스의 보너스 인터뷰를 비롯해 욕설이 가려진 대사와 메시지를 인물의 말투와 앞뒤 문맥에 맞게 다듬었습니다.
+- 원작에서 말을 가리는 기호와 대사가 끊기는 연출은 유지했습니다.
 
 ## v1.0.6 변경 사항
 
